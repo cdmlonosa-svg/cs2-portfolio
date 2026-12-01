@@ -23,3 +23,4 @@ _Progamming Exercises 1_
 _Progamming Exercises 2_  
 [Exercise 1: My School Bag](q2/Exercise1.py)  
 [Exercise 2: Travel Destination Manager](q2/Exercise2.py)
+_Programming Exercise 3_  
