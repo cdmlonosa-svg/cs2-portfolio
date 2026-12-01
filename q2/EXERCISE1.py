@@ -13,17 +13,21 @@ print(supplies)
 supplies.append("Tape")
 # This creates a heading with the words "After Adding Tape:”
 print("After Adding Tape:")
-# This prints the updated list, supplies (after adding tape at the end of the list).
+# This prints the updated list, supplies (after adding "Tape" at the end of the list).
 print(supplies)
 
-# 4. Use insert() to add "Markers" at index 1
+# Use insert() to add "Markers" at index 1
 supplies.insert(1, "Markers")
+# This creates a heading with the words “After Inserting Markers:”
 print("After Inserting Markers:")
+# This prints the updated list, supplies (after adding "Markers" at index 1).
 print(supplies)
 
-# 5. This uses remove() to remove "Glue"
+# This uses remove() to remove "Glue"
 supplies.remove("Glue")
+# This creates a heading with the words “After Removing Glue:"
 print("After Removing Glue:")
+# This prints the updated list, supplies (after removing "Glue").
 print(supplies)
 
 # This displys the updated list and total count using len()
