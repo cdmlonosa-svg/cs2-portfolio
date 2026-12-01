@@ -1,3 +1,5 @@
+# Problem 1: Science Club Supply Organizer
+
 # This prints a heading with the words “Science Club Supply Organizer”
 print("Science Club Supply Organizer")
 
