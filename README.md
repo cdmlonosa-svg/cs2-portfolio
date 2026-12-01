@@ -24,4 +24,5 @@ _Progamming Exercises 2_
 [Exercise 1: My School Bag](q2/Exercise1.py)  
 [Exercise 2: Travel Destination Manager](q2/Exercise2.py)  
 _Programming Exercise 3_  
-[Problem 1: Science Club Supply Organizer](q2/EXERCISE1.py)
+[Problem 1: Science Club Supply Organizer](q2/EXERCISE1.py)  
+[Problem 2: Classroom Attendance Counter](q2/EXERCISE2.py)
